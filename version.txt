@@ -1,2 +1,2 @@
-1.4
-Friends and invites. Mic settings now work in the dub and Live Microphone.
+1.5
+Cinema when you watch, louder voices, Apply button, friends and mic fixes.
