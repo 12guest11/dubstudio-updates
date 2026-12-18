@@ -1,2 +1,2 @@
-1.5
-Cinema when you watch, louder voices, Apply button, friends and mic fixes.
+1.6
+Mic test now sounds the same as the game. Per-line pitch and loudness.
