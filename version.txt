@@ -1,2 +1,2 @@
-1.6
-Mic test now sounds the same as the game. Per-line pitch and loudness.
+1.7
+Mic setup screen, uses your computer's selected mic, smooth sound visualiser.
