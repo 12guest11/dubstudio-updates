@@ -1,2 +1,2 @@
-1.8
-A totally new look: pick Pop, Curtain, Neon or Classic in Settings. Smoother screens, 14 voice types, more mic effects (noise gate, EQ, echo, reverb), keyboard shortcuts.
+1.9
+New start-up intro and pastel main menu. Voices are the same loudness in the game as in the mic settings.
