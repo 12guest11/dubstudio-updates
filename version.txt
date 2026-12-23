@@ -1,2 +1,2 @@
 1.9
-New start-up intro and pastel main menu. Voices are the same loudness in the game as in the mic settings.
+New Doki theme with a start-up intro, pastel menu and music. Voices are the same loudness in the game as in the mic settings.
